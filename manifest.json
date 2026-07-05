@@ -9,12 +9,12 @@
   "theme_color": "#f5e56b",
   "icons": [
     {
-      "src": "инимп.png",
+      "src": "Инимп.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "инимп.png",
+      "src": "Инимп.png",
       "sizes": "192x192",
       "type": "image/png"
     }
