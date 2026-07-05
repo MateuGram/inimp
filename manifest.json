@@ -1,0 +1,13 @@
+{
+  "name": "Инвестиционная Империя",
+  "short_name": "ИнвестИмперия",
+  "start_url": "index.html",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "инимп.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
